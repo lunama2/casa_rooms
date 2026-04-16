@@ -1,0 +1,87 @@
+.section {
+  background: var(--color-background-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--border-radius-lg);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+
+.instruction {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.stepDisplay {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+  min-height: 20px;
+}
+
+.timerDisplay {
+  font-size: 48px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  text-align: center;
+  letter-spacing: -1px;
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.progressBar {
+  height: 4px;
+  background: var(--color-background-secondary);
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 2px;
+  background: #1D9E75;
+  transition: width 0.5s linear;
+}
+
+.doneMsg {
+  text-align: center;
+  font-size: 15px;
+  color: #0F6E56;
+  font-weight: 500;
+  padding: 0.5rem 0 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 8px 20px;
+  font-size: 14px;
+  border-radius: var(--border-radius-md);
+  border: 0.5px solid var(--color-border-secondary);
+  background: transparent;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--color-background-secondary);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
