@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Microbreaks',
+  title: 'DeskDetox',
   description: 'Short, intentional pauses to protect your body and mind during long screen sessions.',
 };
 

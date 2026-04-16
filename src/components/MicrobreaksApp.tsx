@@ -32,11 +32,11 @@ export default function MicrobreaksApp() {
   return (
     <div className={styles.app}>
       <h2 className="sr-only">
-        Tech wellness microbreaks app — choose a break type, set a timer, and track your daily streak
+        DeskDetox — choose a break type, set a timer, and track your daily streak
       </h2>
 
       <div className={styles.header}>
-        <h1>Microbreaks</h1>
+        <h1>DeskDetox</h1>
         <p>Short, intentional pauses to protect your body and mind during long screen sessions.</p>
       </div>
 
